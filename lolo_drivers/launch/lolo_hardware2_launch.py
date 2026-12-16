@@ -80,7 +80,7 @@ def generate_launch_description():
 
 
     svs_to_ins_node = Node(
-        package='lolo_svs_to_ins',
+        package='lolo_drivers',
         namespace=robot_ns,
         executable='lolo_svs_to_ins_node',
         name='lolo_svs_to_ins',

@@ -26,6 +26,7 @@ setup(
             'menu_input = lolo_drivers.menu_input:main',
             'menu_output = lolo_drivers.menu_output:main',
             'usbl_interface = lolo_drivers.usbl_interface:main',
+            'lolo_svs_to_ins_node = lolo_drivers.lolo_svs_to_ins_node:main'
         ],
     },
 )
